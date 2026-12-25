@@ -24,3 +24,6 @@ jobs:
           tags: |
             ${{ github.repository }}:latest
             ${{ github.repository }}:${{ github.sha }}
+          platforms: |
+            linux/amd64
+            linux/arm64
